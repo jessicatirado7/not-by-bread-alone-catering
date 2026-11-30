@@ -1,0 +1,22 @@
+# Installed development tools and dependencies
+**/node_modules/
+docs/redesign/tools/media/
+
+# Generated audit reports, screenshots, and temporary browser data
+docs/**/evidence/
+**/chrome-profile*/
+**/playwright*profile*/
+*.log
+*.tmp
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
